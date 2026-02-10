@@ -24,5 +24,5 @@ For this modifications have two ways, the first is: chmod g=r,o=r project-01. Th
 <img src="Screenshot 2026-02-10 161342.png" alt="imagem 1" width="600"> <br>
 The second way is: chmod g-wx,o-x project-02. This command removes the specified permissions.
 <img src="Screenshot 2026-02-10 161937.png" alt="imagem 1" width="600"> <br>
-The last modification is in the file read_me.txt. Always ensuring that the changes were made using the command ls -la.
+The last modification is in the file read_me.txt. Always ensuring that the changes were made using the command ls -la. <br>
 <img src="Screenshot 2026-02-10 162246.png" alt="imagem 1" width="600"> <br></p>
